@@ -1,28 +1,47 @@
 <!doctype html>
-<html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>달콤공방_테스트 — 매일 아침 구워내는 수제 쿠키 공방</title>
-    <meta
-      name="description"
-      content="달콤공방_테스트는 프랑스산 발효 버터와 엄선한 재료로 매일 아침 정성껏 구워내는 수제 쿠키 전문 베이커리입니다. 초코칩, 말차, 솔티드 캐러멜 쿠키를 카카오톡 채널로 간편하게 주문하세요."
-    />
-    <meta property="og:title" content="달콤공방_테스트 — 매일 아침 구워내는 수제 쿠키 공방" />
-    <meta
-      property="og:description"
-      content="프랑스산 발효 버터와 엄선한 재료로 매일 아침 정성껏 구워내는 수제 쿠키 전문 베이커리, 달콤공방_테스트."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+<html lang="ko"><head>
+    
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>달콤공방_테스트</title>
+    <meta name="description" content="맛나요 맛나">
+
+    <!-- 카카오톡 · SNS 공유 미리보기 (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="달콤공방_테스트">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="달콤공방_테스트">
+    <meta property="og:description" content="맛나요 맛나">
+    <!-- TODO: 실제 배포된 사이트 URL(https://...)을 입력해 주세요 -->
+    <meta property="og:url" content="">
+    <!-- TODO: 카카오톡/SNS 공유용 대표 이미지 URL(권장 1200x630px, https://...)을 입력해 주세요 -->
+    <meta property="og:image" content="">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="달콤공방_테스트 수제 쿠키 대표 이미지">
+
+    <!-- X(트위터) 공유 카드 -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="달콤공방_테스트">
+    <meta name="twitter:description" content="맛나요 맛나">
+    <!-- TODO: 대표 이미지 URL(https://...)을 입력해 주세요 -->
+    <meta name="twitter:image" content="">
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "달콤공방_테스트",
+        "description": "맛나요 맛나"
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&amp;family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <style>
       :root {
+        /* 60-30-10 Warm Artisanal Bakery Palette */
         --bg-canvas: #faf6f0;
         --bg-subtle: #f3ece2;
         --bg-surface: #fffdf9;
@@ -130,7 +149,9 @@
         font-variant-numeric: tabular-nums;
       }
 
-      /* Top Navigation Bar */
+      /* ----------------------------------------
+         Top Navigation Bar (3-Zone Contract)
+      ---------------------------------------- */
       .site-header {
         position: sticky;
         top: 0;
@@ -223,7 +244,9 @@
         transform: translateY(1px);
       }
 
-      /* Buttons */
+      /* ----------------------------------------
+         Buttons
+      ---------------------------------------- */
       .btn {
         display: inline-flex;
         align-items: center;
@@ -298,7 +321,20 @@
         border-color: var(--hero-ink);
       }
 
-      /* Full-Width Hero Section (#AD9466) */
+      .btn-ghost {
+        background-color: transparent;
+        color: var(--text-secondary);
+        padding: 10px 14px;
+      }
+
+      .btn-ghost:hover {
+        color: var(--text-primary);
+        background-color: var(--bg-subtle);
+      }
+
+      /* ----------------------------------------
+         Full-Width Hero Section (#AD9466)
+      ---------------------------------------- */
       .hero {
         width: 100%;
         background-color: var(--bg-hero);
@@ -387,7 +423,9 @@
         object-fit: cover;
       }
 
-      /* Section Common Layout */
+      /* ----------------------------------------
+         Section Common Layout
+      ---------------------------------------- */
       .section {
         padding-block: 80px;
       }
@@ -434,7 +472,9 @@
         color: var(--text-secondary);
       }
 
-      /* Signature Cookie Cards Grid */
+      /* ----------------------------------------
+         Signature Cookie Cards Grid (3 Columns)
+      ---------------------------------------- */
       .product-grid {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -590,7 +630,9 @@
         color: var(--text-primary);
       }
 
-      /* Bakery Promises + Order Guide */
+      /* ----------------------------------------
+         Bakery Promises + Order Guide Section
+      ---------------------------------------- */
       .story-grid {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -769,7 +811,9 @@
         flex: 1;
       }
 
-      /* Footer */
+      /* ----------------------------------------
+         Footer (운영시간, 연락처, 인스타그램)
+      ---------------------------------------- */
       .site-footer {
         background-color: var(--bg-footer);
         border-top: 1px solid var(--border-hairline);
@@ -864,7 +908,41 @@
         color: var(--text-muted);
       }
 
-      /* Cookie Detail Modal */
+      .footer-bottom-right {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 18px;
+      }
+
+      .download-html-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        min-height: 40px;
+        padding: 8px 16px;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--border-strong);
+        background-color: var(--bg-surface);
+        color: var(--text-primary);
+        font-size: 0.8125rem;
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color 160ms var(--ease-out),
+          border-color 160ms var(--ease-out),
+          color 160ms var(--ease-out);
+      }
+
+      .download-html-btn:hover {
+        background-color: var(--cta-bg);
+        border-color: var(--cta-bg);
+        color: var(--cta-text);
+      }
+
+      /* ----------------------------------------
+         Cookie Detail Modal (Accessible Dialog)
+      ---------------------------------------- */
       .modal-backdrop {
         position: fixed;
         inset: 0;
@@ -1009,7 +1087,9 @@
         flex: 1;
       }
 
-      /* Live Toast */
+      /* ----------------------------------------
+         Subtle Live Toast Notification
+      ---------------------------------------- */
       .toast {
         position: fixed;
         left: 50%;
@@ -1033,7 +1113,9 @@
         transform: translate(-50%, 0);
       }
 
-      /* Responsive Breakpoints */
+      /* ----------------------------------------
+         Responsive Breakpoints
+      ---------------------------------------- */
       @media (max-width: 1024px) {
         .hero-grid {
           grid-template-columns: 1fr;
@@ -1124,9 +1206,9 @@
         }
       }
     </style>
-  </head>
+  <script src="/_aistudio-iframe.js?v=b4dec409"></script><script src="https://cdn.jsdelivr.net/npm/html2canvas-pro@2.0.4/dist/html2canvas-pro.min.js" integrity="sha384-o5pmYZiuPzDOMe4kzsNTJgIO+GR+a8k+9HFsHv+7q8aIhwuzT0fp0/T/L32ogwFE" crossorigin="anonymous"></script><style>.aistudio-hover-highlight { box-shadow: inset 0 0 0 0.5px white, inset 0 0 0 1.5px rgba(128,128,128,0.6) !important; }.aistudio-active-highlight { outline: 2px solid #87a9ff !important; outline-offset: -2px !important; box-shadow: 0 0 0 0.5px rgba(0,0,0,0.3), inset 0 0 0 0.5px rgba(0,0,0,0.3) !important; }.aistudio-generating-blur { filter: blur(5px) grayscale(100%) brightness(28%) !important; transition: filter 0.3s ease; }#aistudio-focus-mode-tag { position: absolute; display: none; align-items: center; gap: 4px; background: #87a9ff; border-radius: 12px; z-index: 10000; padding: 8px; color: #32302c; font-family: Inter, sans-serif; font-size: 14px; font-style: normal; font-weight: 500; line-height: 21px; pointer-events: none; }#aistudio-hover-mode-tag { position: absolute; display: none; align-items: center; gap: 4px; background: rgba(128,128,128,0.6); border-radius: 12px; z-index: 10000; padding: 8px; color: white; font-family: Inter, sans-serif; font-size: 14px; font-style: normal; font-weight: 500; line-height: 21px; pointer-events: none; }.aistudio-img-icon { display: none; vertical-align: middle; pointer-events: auto; cursor: pointer; }.aistudio-img-icon.visible { display: inline-flex; }#aistudio-focus-mode-tag .aistudio-img-icon { position: relative; width: 26px; height: 26px; background: #32302c; border-radius: 6px; margin: -4px -4px -4px 0; }#aistudio-focus-mode-tag .aistudio-img-icon::before { content: ""; position: absolute; top: 4px; left: 4px; width: 18px; height: 18px; background-color: white; -webkit-mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); -webkit-mask-size: contain; -webkit-mask-repeat: no-repeat; mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); mask-size: contain; mask-repeat: no-repeat; }#aistudio-hover-mode-tag .aistudio-img-icon { position: relative; width: 18px; height: 18px; margin-left: 4px; }#aistudio-hover-mode-tag .aistudio-img-icon::before { content: ""; position: absolute; top: 0; left: 0; width: 18px; height: 18px; background-color: white; -webkit-mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); -webkit-mask-size: contain; -webkit-mask-repeat: no-repeat; mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); mask-size: contain; mask-repeat: no-repeat; }#aistudio-focus-mode-tag .aistudio-img-icon:hover, #aistudio-hover-mode-tag .aistudio-img-icon:hover { background: #424242 !important; }#aistudio-focus-mode-tag .aistudio-img-icon:active, #aistudio-hover-mode-tag .aistudio-img-icon:active { background: #393f51 !important; }</style></head>
   <body>
-    <!-- Top Navigation Bar -->
+    <!-- Top Navigation Bar (3-Zone Contract) -->
     <header class="site-header">
       <div class="container header-inner">
         <a href="#top" class="brand-wordmark">달콤공방_테스트</a>
@@ -1138,19 +1220,14 @@
           <a href="#info" class="nav-link">매장 안내</a>
         </nav>
 
-        <a
-          href="https://pf.kakao.com/_dalkom_test"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="header-cta js-kakao-link"
-        >
+        <a href="https://pf.kakao.com/_dalkom_test" target="_blank" rel="noopener noreferrer" class="header-cta js-kakao-link">
           주문하기
         </a>
       </div>
     </header>
 
     <main id="top">
-      <!-- Full-Width Hero Section (#AD9466) -->
+      <!-- Full-Width Hero Section -->
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-copy">
@@ -1168,22 +1245,9 @@
               <span>매장 픽업 및 당일 발송</span>
             </div>
             <div class="hero-actions">
-              <a
-                href="https://pf.kakao.com/_dalkom_test"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-primary btn-hero-order js-kakao-link"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M12 3C6.477 3 2 6.582 2 11c0 2.86 1.883 5.367 4.716 6.774-.163.61-.592 2.214-.678 2.557-.106.425.156.419.328.305.135-.09 2.152-1.463 3.027-2.058.842.126 1.716.192 2.607.192 5.523 0 10-3.582 10-8S17.523 3 12 3z"
-                  />
+              <a href="https://pf.kakao.com/_dalkom_test" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-hero-order js-kakao-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 3C6.477 3 2 6.582 2 11c0 2.86 1.883 5.367 4.716 6.774-.163.61-.592 2.214-.678 2.557-.106.425.156.419.328.305.135-.09 2.152-1.463 3.027-2.058.842.126 1.716.192 2.607.192 5.523 0 10-3.582 10-8S17.523 3 12 3z"></path>
                 </svg>
                 주문하기
               </a>
@@ -1192,27 +1256,14 @@
           </div>
 
           <div class="hero-media-frame">
-            <img
-              src="./images/hero-bakery.jpg"
-              alt="달콤공방_테스트의 갓 구운 수제 쿠키와 드립 커피가 놓인 따뜻한 베이커리 테이블"
-              referrerpolicy="no-referrer"
-              loading="eager"
-              data-fallback-title="달콤공방_테스트"
-            />
+            <img src="./src/assets/images/hero_bakery_cookies_1798608475158.jpg" alt="달콤공방_테스트의 갓 구운 수제 쿠키와 드립 커피가 놓인 따뜻한 베이커리 테이블" referrerpolicy="no-referrer" loading="eager" data-fallback-title="달콤공방_테스트">
             <div class="image-fallback" aria-hidden="true">
-              <svg
-                width="36"
-                height="36"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-              >
-                <circle cx="12" cy="12" r="9" />
-                <circle cx="9.5" cy="10" r="1" fill="currentColor" />
-                <circle cx="14.5" cy="9.5" r="1" fill="currentColor" />
-                <circle cx="11.5" cy="14.5" r="1" fill="currentColor" />
-                <circle cx="15" cy="13.5" r="0.8" fill="currentColor" />
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="9.5" cy="10" r="1" fill="currentColor"></circle>
+                <circle cx="14.5" cy="9.5" r="1" fill="currentColor"></circle>
+                <circle cx="11.5" cy="14.5" r="1" fill="currentColor"></circle>
+                <circle cx="15" cy="13.5" r="0.8" fill="currentColor"></circle>
               </svg>
               <span class="image-fallback-title">달콤공방_테스트</span>
               <span>갓 구운 수제 쿠키 컬렉션</span>
@@ -1236,14 +1287,10 @@
           </div>
 
           <div class="product-grid" id="cookie-grid">
+            <!-- Rendered statically in HTML for zero-latency display & SEO -->
             <article class="product-card" data-cookie-id="chocochip">
               <div class="product-media">
-                <img
-                  src="./images/cookie-chocochip.jpg"
-                  alt="벨기에산 다크 초콜릿 청크가 듬뿍 들어간 초코칩 쿠키"
-                  referrerpolicy="no-referrer"
-                  loading="lazy"
-                />
+                <img src="./src/assets/images/cookie_chocochip_1798608474301.jpg" alt="벨기에산 다크 초콜릿 청크가 듬뿍 들어간 초코칩 쿠키" referrerpolicy="no-referrer" loading="lazy">
                 <div class="image-fallback" aria-hidden="true">
                   <span class="image-fallback-title">초코칩 쿠키</span>
                   <span>Belgian Dark Chocolate</span>
@@ -1264,20 +1311,10 @@
                   넣어 겉은 바삭하고 속은 묵직하게 녹아드는 클래식 쿠키입니다.
                 </p>
                 <div class="product-actions">
-                  <button
-                    type="button"
-                    class="product-detail-btn"
-                    data-open-detail="chocochip"
-                  >
+                  <button type="button" class="product-detail-btn" data-open-detail="chocochip">
                     상세 보기
                   </button>
-                  <a
-                    href="https://pf.kakao.com/_dalkom_test"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-primary js-kakao-link"
-                    data-cookie-order="초코칩 쿠키"
-                  >
+                  <a href="https://pf.kakao.com/_dalkom_test" target="_blank" rel="noopener noreferrer" class="btn btn-primary js-kakao-link" data-cookie-order="초코칩 쿠키">
                     주문하기
                   </a>
                 </div>
@@ -1286,12 +1323,7 @@
 
             <article class="product-card" data-cookie-id="matcha">
               <div class="product-media">
-                <img
-                  src="./images/cookie-matcha.jpg"
-                  alt="제주 유기농 말차 반죽에 화이트 초콜릿과 마카다미아가 어우러진 말차 쿠키"
-                  referrerpolicy="no-referrer"
-                  loading="lazy"
-                />
+                <img src="./src/assets/images/cookie_matcha_1798608476050.jpg" alt="제주 유기농 말차 반죽에 화이트 초콜릿과 마카다미아가 어우러진 말차 쿠키" referrerpolicy="no-referrer" loading="lazy">
                 <div class="image-fallback" aria-hidden="true">
                   <span class="image-fallback-title">말차 쿠키</span>
                   <span>Jeju Organic Matcha</span>
@@ -1312,20 +1344,10 @@
                   고소하게 구운 마카다미아를 조화롭게 담아냈습니다.
                 </p>
                 <div class="product-actions">
-                  <button
-                    type="button"
-                    class="product-detail-btn"
-                    data-open-detail="matcha"
-                  >
+                  <button type="button" class="product-detail-btn" data-open-detail="matcha">
                     상세 보기
                   </button>
-                  <a
-                    href="https://pf.kakao.com/_dalkom_test"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-primary js-kakao-link"
-                    data-cookie-order="말차 쿠키"
-                  >
+                  <a href="https://pf.kakao.com/_dalkom_test" target="_blank" rel="noopener noreferrer" class="btn btn-primary js-kakao-link" data-cookie-order="말차 쿠키">
                     주문하기
                   </a>
                 </div>
@@ -1334,12 +1356,7 @@
 
             <article class="product-card" data-cookie-id="caramel">
               <div class="product-media">
-                <img
-                  src="./images/cookie-caramel.jpg"
-                  alt="수제 버터 캐러멜과 게랑드 소금을 올린 솔티드 캐러멜 쿠키"
-                  referrerpolicy="no-referrer"
-                  loading="lazy"
-                />
+                <img src="./src/assets/images/cookie_salted_caramel_1798608476405.jpg" alt="수제 버터 캐러멜과 게랑드 소금을 올린 솔티드 캐러멜 쿠키" referrerpolicy="no-referrer" loading="lazy">
                 <div class="image-fallback" aria-hidden="true">
                   <span class="image-fallback-title">솔티드 캐러멜 쿠키</span>
                   <span>Handmade Butter Caramel</span>
@@ -1360,20 +1377,10 @@
                   소금 결정으로 마무리해 깊은 단짠의 풍미를 완성했습니다.
                 </p>
                 <div class="product-actions">
-                  <button
-                    type="button"
-                    class="product-detail-btn"
-                    data-open-detail="caramel"
-                  >
+                  <button type="button" class="product-detail-btn" data-open-detail="caramel">
                     상세 보기
                   </button>
-                  <a
-                    href="https://pf.kakao.com/_dalkom_test"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-primary js-kakao-link"
-                    data-cookie-order="솔티드 캐러멜 쿠키"
-                  >
+                  <a href="https://pf.kakao.com/_dalkom_test" target="_blank" rel="noopener noreferrer" class="btn btn-primary js-kakao-link" data-cookie-order="솔티드 캐러멜 쿠키">
                     주문하기
                   </a>
                 </div>
@@ -1421,7 +1428,7 @@
             </div>
           </div>
 
-          <!-- Order Message Composer -->
+          <!-- Vanilla JS Order Message Helper -->
           <div id="order" class="order-composer" aria-labelledby="composer-heading">
             <div>
               <h3 id="composer-heading" class="composer-title">카카오톡 주문서 미리 작성하기</h3>
@@ -1437,21 +1444,11 @@
                     <span class="qty-unit tabular">개당 4,200원</span>
                   </div>
                   <div class="stepper" role="group" aria-label="초코칩 쿠키 수량 조절">
-                    <button
-                      type="button"
-                      class="stepper-btn"
-                      data-action="dec"
-                      aria-label="초코칩 쿠키 수량 줄이기"
-                    >
+                    <button type="button" class="stepper-btn" data-action="dec" aria-label="초코칩 쿠키 수량 줄이기">
                       −
                     </button>
-                    <span class="stepper-value tabular" data-qty-value>1</span>
-                    <button
-                      type="button"
-                      class="stepper-btn"
-                      data-action="inc"
-                      aria-label="초코칩 쿠키 수량 늘리기"
-                    >
+                    <span class="stepper-value tabular" data-qty-value="">1</span>
+                    <button type="button" class="stepper-btn" data-action="inc" aria-label="초코칩 쿠키 수량 늘리기">
                       +
                     </button>
                   </div>
@@ -1463,21 +1460,11 @@
                     <span class="qty-unit tabular">개당 4,500원</span>
                   </div>
                   <div class="stepper" role="group" aria-label="말차 쿠키 수량 조절">
-                    <button
-                      type="button"
-                      class="stepper-btn"
-                      data-action="dec"
-                      aria-label="말차 쿠키 수량 줄이기"
-                    >
+                    <button type="button" class="stepper-btn" data-action="dec" aria-label="말차 쿠키 수량 줄이기">
                       −
                     </button>
-                    <span class="stepper-value tabular" data-qty-value>1</span>
-                    <button
-                      type="button"
-                      class="stepper-btn"
-                      data-action="inc"
-                      aria-label="말차 쿠키 수량 늘리기"
-                    >
+                    <span class="stepper-value tabular" data-qty-value="">1</span>
+                    <button type="button" class="stepper-btn" data-action="inc" aria-label="말차 쿠키 수량 늘리기">
                       +
                     </button>
                   </div>
@@ -1489,21 +1476,11 @@
                     <span class="qty-unit tabular">개당 4,600원</span>
                   </div>
                   <div class="stepper" role="group" aria-label="솔티드 캐러멜 쿠키 수량 조절">
-                    <button
-                      type="button"
-                      class="stepper-btn"
-                      data-action="dec"
-                      aria-label="솔티드 캐러멜 쿠키 수량 줄이기"
-                    >
+                    <button type="button" class="stepper-btn" data-action="dec" aria-label="솔티드 캐러멜 쿠키 수량 줄이기">
                       −
                     </button>
-                    <span class="stepper-value tabular" data-qty-value>1</span>
-                    <button
-                      type="button"
-                      class="stepper-btn"
-                      data-action="inc"
-                      aria-label="솔티드 캐러멜 쿠키 수량 늘리기"
-                    >
+                    <span class="stepper-value tabular" data-qty-value="">1</span>
+                    <button type="button" class="stepper-btn" data-action="inc" aria-label="솔티드 캐러멜 쿠키 수량 늘리기">
                       +
                     </button>
                   </div>
@@ -1516,17 +1493,17 @@
                 <span class="summary-label" id="summary-count">선택 수량 3개</span>
                 <span class="summary-total tabular" id="summary-total">13,300원</span>
               </div>
-              <pre class="summary-preview" id="order-preview" aria-live="polite"></pre>
+              <pre class="summary-preview" id="order-preview" aria-live="polite">안녕하세요! 달콤공방_테스트 수제 쿠키 주문 문의드립니다.
+- 초코칩 쿠키 1개 (4,200원)
+- 말차 쿠키 1개 (4,500원)
+- 솔티드 캐러멜 쿠키 1개 (4,600원)
+총 수량: 3개 / 예상 금액: 13,300원
+수령 방법: (매장 픽업 / 택배 중 선택)</pre>
               <div class="summary-actions">
                 <button type="button" class="btn btn-secondary" id="copy-order-btn">
                   주문 문구 복사
                 </button>
-                <a
-                  href="https://pf.kakao.com/_dalkom_test"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-primary js-kakao-link"
-                >
+                <a href="https://pf.kakao.com/_dalkom_test" target="_blank" rel="noopener noreferrer" class="btn btn-primary js-kakao-link">
                   주문하기
                 </a>
               </div>
@@ -1546,12 +1523,7 @@
               매일 아침 따뜻한 버터 향과 함께 정성껏 구워내는 수제 쿠키 공방입니다.
               단체 답례품 및 선물 박스 문의도 카카오톡 채널로 편하게 남겨주세요.
             </p>
-            <a
-              href="https://pf.kakao.com/_dalkom_test"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="footer-link js-kakao-link"
-            >
+            <a href="https://pf.kakao.com/_dalkom_test" target="_blank" rel="noopener noreferrer" class="footer-link js-kakao-link">
               카카오톡 채널 바로가기
               <span aria-hidden="true">↗</span>
             </a>
@@ -1571,12 +1543,7 @@
             <ul class="footer-list">
               <li>
                 <a href="tel:02-1234-5678" class="footer-link tabular">02-1234-5678</a>
-                <button
-                  type="button"
-                  class="copy-inline-btn"
-                  id="copy-phone-btn"
-                  data-copy-text="02-1234-5678"
-                >
+                <button type="button" class="copy-inline-btn" id="copy-phone-btn" data-copy-text="02-1234-5678">
                   복사
                 </button>
               </li>
@@ -1589,27 +1556,11 @@
             <h3 class="footer-col-title">인스타그램</h3>
             <ul class="footer-list">
               <li>
-                <a
-                  href="https://www.instagram.com/dalkom_gongbang_test"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="footer-link"
-                  id="instagram-link"
-                >
-                  <svg
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                <a href="https://www.instagram.com/dalkom_gongbang_test" target="_blank" rel="noopener noreferrer" class="footer-link" id="instagram-link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
                   </svg>
                   @dalkom_gongbang_test
                   <span aria-hidden="true">↗</span>
@@ -1622,45 +1573,34 @@
 
         <div class="footer-bottom">
           <span>© <span id="current-year" class="tabular">2026</span> 달콤공방_테스트. All rights reserved.</span>
-          <span>통신판매업 및 식품제조가공업 신고 완료 · 주문 문의는 카카오톡 채널 이용</span>
+          <div class="footer-bottom-right">
+            <span>통신판매업 및 식품제조가공업 신고 완료 · 주문 문의는 카카오톡 채널 이용</span>
+            <button type="button" class="download-html-btn" id="download-html-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              HTML 다운로드
+            </button>
+          </div>
         </div>
       </div>
     </footer>
 
     <!-- Cookie Detail Modal -->
-    <div
-      class="modal-backdrop"
-      id="cookie-modal"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="modal-cookie-name"
-      aria-hidden="true"
-    >
+    <div class="modal-backdrop" id="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="modal-cookie-name" aria-hidden="true">
       <div class="modal-dialog">
         <div class="modal-media">
-          <img id="modal-cookie-img" src="" alt="" referrerpolicy="no-referrer" />
-          <div class="image-fallback" id="modal-image-fallback" aria-hidden="true">
+          <img id="modal-cookie-img" src="" alt="" referrerpolicy="no-referrer" style="display: none;">
+          <div class="image-fallback is-visible" id="modal-image-fallback" aria-hidden="true">
             <span class="image-fallback-title" id="modal-fallback-title"></span>
             <span>달콤공방_테스트 수제 쿠키</span>
           </div>
-          <button
-            type="button"
-            class="modal-close"
-            id="modal-close-btn"
-            aria-label="상세 창 닫기"
-          >
-            <svg
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              aria-hidden="true"
-            >
-              <line x1="18" y1="6" x2="6" y2="18" />
-              <line x1="6" y1="6" x2="18" y2="18" />
+          <button type="button" class="modal-close" id="modal-close-btn" aria-label="상세 창 닫기">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
             </svg>
           </button>
         </div>
@@ -1692,12 +1632,7 @@
             <button type="button" class="btn btn-secondary" id="modal-add-composer-btn">
               주문서에 1개 담기
             </button>
-            <a
-              href="https://pf.kakao.com/_dalkom_test"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-primary js-kakao-link"
-            >
+            <a href="https://pf.kakao.com/_dalkom_test" target="_blank" rel="noopener noreferrer" class="btn btn-primary js-kakao-link">
               카카오톡으로 주문하기
             </a>
           </div>
@@ -1712,7 +1647,9 @@
       (function () {
         'use strict';
 
+        // ============================================================
         // 실제 운영 시 아래 링크와 연락처만 수정하면 전체 페이지에 반영됩니다.
+        // ============================================================
         var STORE_CONFIG = {
           brandName: '달콤공방_테스트',
           kakaoChannelUrl: 'https://pf.kakao.com/_dalkom_test',
@@ -1727,7 +1664,7 @@
             category: 'Signature',
             weight: '85g',
             price: 4200,
-            image: './images/cookie-chocochip.jpg',
+            image: './src/assets/images/cookie_chocochip_1798608474301.jpg',
             alt: '벨기에산 다크 초콜릿 청크가 듬뿍 들어간 초코칩 쿠키',
             description:
               '고소하게 태운 브라운 버터 반죽에 벨기에산 54% 다크 초콜릿 청크를 듬뿍 넣어 겉은 바삭하고 속은 묵직하게 녹아드는 클래식 쿠키입니다.',
@@ -1742,7 +1679,7 @@
             category: 'Best',
             weight: '85g',
             price: 4500,
-            image: './images/cookie-matcha.jpg',
+            image: './src/assets/images/cookie_matcha_1798608476050.jpg',
             alt: '제주 유기농 말차 반죽에 화이트 초콜릿과 마카다미아가 어우러진 말차 쿠키',
             description:
               '제주 유기농 첫물 말차의 쌉싸름하고 깊은 향에 부드러운 화이트 초콜릿과 고소하게 구운 마카다미아를 조화롭게 담아냈습니다.',
@@ -1757,7 +1694,7 @@
             category: 'House Special',
             weight: '90g',
             price: 4600,
-            image: './images/cookie-caramel.jpg',
+            image: './src/assets/images/cookie_salted_caramel_1798608476405.jpg',
             alt: '수제 버터 캐러멜과 게랑드 소금을 올린 솔티드 캐러멜 쿠키',
             description:
               '공방에서 직접 천천히 끓인 진한 수제 버터 캐러멜 위에 프랑스 게랑드 소금 결정으로 마무리해 깊은 단짠의 풍미를 완성했습니다.',
@@ -1825,6 +1762,7 @@
           document.body.removeChild(textarea);
         }
 
+        // Sync KakaoTalk & Instagram links from STORE_CONFIG
         function applyStoreLinks() {
           var kakaoLinks = document.querySelectorAll('.js-kakao-link');
           kakaoLinks.forEach(function (link) {
@@ -1840,6 +1778,7 @@
           }
         }
 
+        // Zero-Broken-Image fallback handler
         function bindImageFallbacks() {
           var images = document.querySelectorAll('img');
           images.forEach(function (img) {
@@ -1857,6 +1796,7 @@
           });
         }
 
+        // Build KakaoTalk Order Preview Text
         function getOrderMessage() {
           var lines = ['안녕하세요! ' + STORE_CONFIG.brandName + ' 수제 쿠키 주문 문의드립니다.'];
           var totalCount = 0;
@@ -1956,6 +1896,7 @@
           }
         }
 
+        // Cookie Detail Modal
         var modalBackdrop = document.getElementById('cookie-modal');
         var modalCloseBtn = document.getElementById('modal-close-btn');
         var modalAddBtn = document.getElementById('modal-add-composer-btn');
@@ -2050,12 +1991,61 @@
           }
         }
 
+        function bindHtmlDownload() {
+          var downloadBtn = document.getElementById('download-html-btn');
+          if (!downloadBtn) return;
+
+          downloadBtn.addEventListener('click', function () {
+            var clone = document.documentElement.cloneNode(true);
+
+            // Remove dev-server injected scripts so the downloaded file stays 100% standalone
+            var devScripts = clone.querySelectorAll(
+              'script[src*="/@vite"], script[src*="@react-refresh"]'
+            );
+            devScripts.forEach(function (node) {
+              node.remove();
+            });
+
+            // Reset transient UI states before exporting
+            var clonedToast = clone.querySelector('#toast');
+            if (clonedToast) {
+              clonedToast.classList.remove('is-visible');
+              clonedToast.textContent = '';
+            }
+            var clonedModal = clone.querySelector('#cookie-modal');
+            if (clonedModal) {
+              clonedModal.classList.remove('is-open');
+              clonedModal.setAttribute('aria-hidden', 'true');
+            }
+            if (clone.querySelector('body')) {
+              clone.querySelector('body').style.overflow = '';
+            }
+
+            var htmlContent = '<!doctype html>\n' + clone.outerHTML;
+            var blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            var url = URL.createObjectURL(blob);
+            var link = document.createElement('a');
+            link.href = url;
+            link.download = 'index.html';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            window.setTimeout(function () {
+              URL.revokeObjectURL(url);
+            }, 1000);
+
+            showToast('메타 태그가 포함된 index.html 파일을 다운로드합니다.');
+          });
+        }
+
         applyStoreLinks();
         bindImageFallbacks();
         bindOrderComposer();
         bindModalEvents();
+        bindHtmlDownload();
         renderOrderComposer();
       })();
     </script>
-  </body>
-</html>
+  
+
+</body></html>
